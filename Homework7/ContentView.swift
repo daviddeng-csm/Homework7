@@ -3,7 +3,7 @@
 //
 //  Assignment 7
 //  David Deng
-//  October 1, 2024
+//  September 30, 2025
 //
 //  Created by David Deng on 9/30/25.
 //
@@ -48,12 +48,12 @@ struct ContentView: View {
                 VStack(alignment: .leading, spacing: 10) {
                     Text("Bio:")
                         .font(.title2)
-                        .alignmentGuide(.nameAlignment) { d in d[.top] }
                     
                     Text("I'm a full time student in the College of San Mateo, working toward a certificate in web and mobile development. I'm currently taking CIS 137 iOS/Swift Programming.")
                         .font(.body)
                         .foregroundColor(.primary)
                         .fixedSize(horizontal: false, vertical: true)
+                        .alignmentGuide(.nameAlignment) { d in d[.top] }
                 }
             }
             .padding(.horizontal, 20)
