@@ -10,9 +10,9 @@ This is an iOS SwiftUI application created for Homework 7, demonstrating the use
 - **SwiftUI Best Practices**: Modern SwiftUI implementation
 
 ## Requirements
-- iOS 15.0+
-- Xcode 13.0+
-- Swift 5.5+
+- iOS 18.5
+- Xcode 16.4
+- Swift 5.0
 
 ## Project Structure
 ```
@@ -49,7 +49,7 @@ Homework7/
 ## Author
 David Deng
 Course: CIS 137 iOS/Swift Programming  
-Date: October 1, 2024
+Date: September 30, 2025
 
 ## Submission
 This project was submitted for Homework 7 as part of the iOS Development course requirements.
